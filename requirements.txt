@@ -1,0 +1,5 @@
+imap-tools
+requests
+python-dotenv
+plyer
+prison
